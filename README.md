@@ -1,7 +1,5 @@
 # Format Fluid
 
-**[Live Demo](https://format-fluid-production.up.railway.app)**
-
 > Turn one long-form video into platform-ready short clips — with auto-captions, smart reframing, and native copy for every platform.
 
 ## The Problem
@@ -11,10 +9,6 @@ Creators spend 40% of their week repurposing content. A 20-min YouTube video bec
 ## The Solution
 
 Drop a video. Get vertical clips, synced captions, and platform-native copy in under 2 minutes.
-
-## Demo
-
-![Format Fluid Demo](demo.gif)
 
 ## How It Works
 
